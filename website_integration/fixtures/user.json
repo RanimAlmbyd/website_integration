@@ -1,0 +1,205 @@
+[
+ {
+  "active_sessions": [],
+  "allowed_in_mentions": 1,
+  "api_key": "0eb34949f19ee36",
+  "api_secret": "***************",
+  "banner_image": null,
+  "bio": null,
+  "birth_date": null,
+  "block_modules": [
+   {
+    "module": "Accounts"
+   },
+   {
+    "module": "Assets"
+   },
+   {
+    "module": "Automation"
+   },
+   {
+    "module": "Bulk Transaction"
+   },
+   {
+    "module": "Buying"
+   },
+   {
+    "module": "Communication"
+   },
+   {
+    "module": "Contacts"
+   },
+   {
+    "module": "Core"
+   },
+   {
+    "module": "CRM"
+   },
+   {
+    "module": "Custom"
+   },
+   {
+    "module": "Desk"
+   },
+   {
+    "module": "EBX Amh"
+   },
+   {
+    "module": "EDI"
+   },
+   {
+    "module": "Email"
+   },
+   {
+    "module": "ERPNext Integrations"
+   },
+   {
+    "module": "Geo"
+   },
+   {
+    "module": "Healthcare"
+   },
+   {
+    "module": "HR"
+   },
+   {
+    "module": "Integrations"
+   },
+   {
+    "module": "Maintenance"
+   },
+   {
+    "module": "Manufacturing"
+   },
+   {
+    "module": "Payroll"
+   },
+   {
+    "module": "Portal"
+   },
+   {
+    "module": "Printing"
+   },
+   {
+    "module": "Projects"
+   },
+   {
+    "module": "Quality Management"
+   },
+   {
+    "module": "Regional"
+   },
+   {
+    "module": "Selling"
+   },
+   {
+    "module": "Setup"
+   },
+   {
+    "module": "Stock"
+   },
+   {
+    "module": "Subcontracting"
+   },
+   {
+    "module": "Support"
+   },
+   {
+    "module": "Telephony"
+   },
+   {
+    "module": "Utilities"
+   },
+   {
+    "module": "Website"
+   },
+   {
+    "module": "WebSite Integration"
+   },
+   {
+    "module": "Workflow"
+   }
+  ],
+  "bulk_actions": 1,
+  "bypass_restrict_ip_check_if_2fa_enabled": 0,
+  "code_editor_type": "vscode",
+  "dashboard": 1,
+  "default_app": null,
+  "default_workspace": null,
+  "defaults": [],
+  "desk_theme": "Light",
+  "docstatus": 0,
+  "doctype": "User",
+  "document_follow_frequency": "Daily",
+  "document_follow_notify": 0,
+  "email": "website-api@erpnext.com",
+  "email_signature": null,
+  "enabled": 1,
+  "first_name": "Amh Landing Page  ",
+  "follow_assigned_documents": 0,
+  "follow_commented_documents": 0,
+  "follow_created_documents": 0,
+  "follow_liked_documents": 0,
+  "follow_shared_documents": 0,
+  "form_navigation_buttons": 0,
+  "form_sidebar": 1,
+  "full_name": "Amh Landing Page  ",
+  "gender": null,
+  "home_settings": null,
+  "interest": null,
+  "language": "en",
+  "last_active": "2026-06-06 13:16:08.247433",
+  "last_ip": null,
+  "last_known_versions": null,
+  "last_login": null,
+  "last_name": null,
+  "last_password_reset_date": null,
+  "last_reset_password_key_generated_on": "2026-06-02 14:10:41.269401",
+  "list_sidebar": 1,
+  "location": null,
+  "login_after": 0,
+  "login_before": 0,
+  "logout_all_sessions": 1,
+  "middle_name": null,
+  "mobile_no": null,
+  "modified": "2026-06-06 15:26:51.646653",
+  "module_profile": null,
+  "mute_sounds": 0,
+  "name": "website-api@erpnext.com",
+  "new_password": "",
+  "notifications": 1,
+  "onboarding_status": "{}",
+  "phone": null,
+  "redirect_url": null,
+  "reset_password_key": "e4c282bdf4e74fbafbcb58e99d960a153aaf11fad2be6226ae98d8d30fa93ed2",
+  "restrict_ip": null,
+  "role_profile_name": null,
+  "role_profiles": [],
+  "roles": [
+   {
+    "role": "Website Integration"
+   }
+  ],
+  "search_bar": 1,
+  "send_me_a_copy": 0,
+  "send_welcome_email": 1,
+  "show_absolute_datetime_in_timeline": 0,
+  "simultaneous_sessions": 2,
+  "social_logins": [
+   {
+    "provider": "frappe",
+    "userid": "be892c534375c00dfca0a23eac0dbe9001d9f5f",
+    "username": null
+   }
+  ],
+  "thread_notify": 1,
+  "time_zone": "Asia/Damascus",
+  "timeline": 1,
+  "unsubscribed": 0,
+  "user_emails": [],
+  "user_image": null,
+  "user_type": "System User",
+  "username": "amh_landing_page__",
+  "view_switcher": 1
+ }
+]
